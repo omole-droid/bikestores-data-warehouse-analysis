@@ -8,21 +8,21 @@ Group project (MSc Data Analytics): **Mulubah D. Lamah, Oluwaseun Omole, Gohar A
 
 ## What it covers
 
-- **`1-bikestores-sql-server-sample-database/`** — scripts to create, populate, and tear
+- **`1-bikestores-sql-server-sample-database/`**: scripts to create, populate, and tear
   down the source BikeStores transactional database (customers, orders, order items,
   products, staff, stores) in SQL Server
-- **`2-data-warehouse-queries/`** — a star-schema sales data mart (`Fact_Sale` at the
+- **`2-data-warehouse-queries/`**: a star-schema sales data mart (`Fact_Sale` at the
   grain of one row per order line, with `Dim_Customer`, `Dim_Date`, `Dim_Product`,
   `Dim_Staff`, `Dim_Store`)
-- **`3-ssis-etl/`** — full SQL Server Integration Services (SSIS) project orchestrating
+- **`3-ssis-etl/`**: full SQL Server Integration Services (SSIS) project orchestrating
   the ETL from the transactional database into the data warehouse
-- **`4-ssrs-reports/`** — SQL Server Reporting Services (SSRS) project with 4 parameterised
+- **`4-ssrs-reports/`**: SQL Server Reporting Services (SSRS) project with 4 parameterised
   reports (sales by year, sales by store, sales by year and product, top 10 products),
   plus the underlying SQL and exported result sets
-- **`5-sql-vs-cql/`** — the same analytical queries written both in SQL (against the
+- **`5-sql-vs-cql/`**: the same analytical queries written both in SQL (against the
   relational warehouse) and Cypher/CQL (against an equivalent Neo4j graph model), with
   screenshots of the Neo4j graph model and query results
-- **`DataStorage_Group_Report.docx`** — the full written report
+- **`DataStorage_Group_Report.docx`**: the full written report
 
 ## Key findings
 
@@ -47,13 +47,13 @@ SQL Server · SSIS · SSRS · Tableau · Neo4j (Cypher/CQL)
 3. Open `3-ssis-etl/Lamah_Gohar_Omole_BikeStore_ETL/Lamah_Gohar_Omole_BikeStore_ETL.sln` in
    Visual Studio (with SSIS project tools installed) to run the ETL
 4. Open `4-ssrs-reports/BikeStores_Reports_Lamah_Omole_Ali_SSRS/BikeStores_Reports_Lamah_Omole_Ali.sln`
-   to view/run the SSRS reports (data source points at `.\SQLEXPRESS;Initial Catalog=BikeStoresDW`
-   — update this in the project if your SQL Server instance is named differently)
+   to view/run the SSRS reports (data source points at `.\SQLEXPRESS;Initial Catalog=BikeStoresDW`,
+   so update this in the project if your SQL Server instance is named differently)
 5. For the graph side, load the same data into Neo4j and compare against the Cypher
    queries in `5-sql-vs-cql/`
 
 ## Notes
 
 All connection strings use Windows Integrated Security (no stored credentials). Visual
-Studio build artifacts (`.vs/`, `bin/`, `obj/`) are excluded — these regenerate
+Studio build artifacts (`.vs/`, `bin/`, `obj/`) are excluded, since these regenerate
 automatically when you open the solution.
